@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #c04848; /* fallback for old browsers */
+  background: -webkit-linear-gradient(
+    to right,
+    #480048,
+    #c04848
+  ); /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(
+    to right,
+    #480048,
+    #c04848
+  ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+form {
+  animation: fadein 0.5s ease-in-out;
+}
+@keyframes fadein {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+fieldset {
+  border: 2px solid;
+  border-color: #febe10;
+  min-height: 250px;
+  width: 280px;
+  border-radius: 20px;
+}
+legend {
+  text-align: left;
+  margin: 20px;
+  padding: 10px;
+  font-size: larger;
+  color: #febe10;
+}
+td {
+  padding: 10px;
+}
+label {
+  color: #ffc72c;
+}
+
+input[type="password"],
+input[type="text"],
+input[type="tel"],
+input[type="email"] {
+  height: 25px;
+  width: 175px;
+  border-radius: 200px;
+  border-color: aliceblue;
+}
+
+input:hover {
+  transform: translateY(-1px);
+  box-shadow: 5px 4px 10px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+  border-color: #667eea;
+  cursor: initial;
+}
+
+input[type="submit"] {
+  padding: 10px;
+  margin: 10px;
+  min-height: 10px;
+  min-width: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  background: #dd5e89; /* fallback for old browsers */
+  background: #2c3e50; /* fallback for old browsers */
+  background: -webkit-linear-gradient(
+    to right,
+    #3498db,
+    #2c3e50
+  ); /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(
+    to right,
+    #3498db,
+    #2c3e50
+  ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+  font-size: medium;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: white;
+  border: none;
+  transition: ease 0.3s;
+}
+input[type="submit"]:hover {
+  box-shadow: 5px 4px 10px #480048;
+  transform: translateY(-4px);
+}
